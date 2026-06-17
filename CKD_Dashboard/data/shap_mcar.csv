@@ -1,0 +1,11 @@
+Feature,Feature_ID,Mean_SHAP,Rank
+BUN,BUN,1.3543,1
+Age (Usia),RIDAGEYR,1.2949,2
+HbA1c,LBXGH,0.2393,3
+Ethnicity (Ras/Etnis),RIDRETH1,0.23,4
+Systolic BP (Sistolik),BPXSY1,0.1729,5
+BMI,BMXBMI,0.1553,6
+Total Cholesterol,LBXTC,0.1025,7
+HDL Cholesterol,HDL,0.0905,8
+Diastolic BP (Diastolik),BPXDI1,0.0567,9
+Gender (Jenis Kelamin),RIAGENDR,0.0459,10

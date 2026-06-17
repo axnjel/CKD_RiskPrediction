@@ -1,0 +1,51 @@
+Level,Feature,Feature_ID,Rank
+0%,Age (Usia),RIDAGEYR,2
+0%,Gender (Jenis Kelamin),RIAGENDR,6
+0%,Ethnicity (Ras/Etnis),RIDRETH1,3
+0%,BMI,BMXBMI,4
+0%,BUN,BUN,1
+0%,Systolic BP (Sistolik),BPXSY1,8
+0%,Diastolic BP (Diastolik),BPXDI1,10
+0%,HbA1c,LBXGH,9
+0%,Total Cholesterol,LBXTC,7
+0%,HDL Cholesterol,HDL,5
+10%,Age (Usia),RIDAGEYR,2
+10%,Gender (Jenis Kelamin),RIAGENDR,9
+10%,Ethnicity (Ras/Etnis),RIDRETH1,3
+10%,BMI,BMXBMI,4
+10%,BUN,BUN,1
+10%,Systolic BP (Sistolik),BPXSY1,8
+10%,Diastolic BP (Diastolik),BPXDI1,10
+10%,HbA1c,LBXGH,7
+10%,Total Cholesterol,LBXTC,6
+10%,HDL Cholesterol,HDL,5
+20%,Age (Usia),RIDAGEYR,2
+20%,Gender (Jenis Kelamin),RIAGENDR,9
+20%,Ethnicity (Ras/Etnis),RIDRETH1,3
+20%,BMI,BMXBMI,5
+20%,BUN,BUN,1
+20%,Systolic BP (Sistolik),BPXSY1,8
+20%,Diastolic BP (Diastolik),BPXDI1,10
+20%,HbA1c,LBXGH,4
+20%,Total Cholesterol,LBXTC,6
+20%,HDL Cholesterol,HDL,7
+30%,Age (Usia),RIDAGEYR,2
+30%,Gender (Jenis Kelamin),RIAGENDR,8
+30%,Ethnicity (Ras/Etnis),RIDRETH1,5
+30%,BMI,BMXBMI,6
+30%,BUN,BUN,1
+30%,Systolic BP (Sistolik),BPXSY1,4
+30%,Diastolic BP (Diastolik),BPXDI1,10
+30%,HbA1c,LBXGH,3
+30%,Total Cholesterol,LBXTC,9
+30%,HDL Cholesterol,HDL,7
+40%,Age (Usia),RIDAGEYR,2
+40%,Gender (Jenis Kelamin),RIAGENDR,10
+40%,Ethnicity (Ras/Etnis),RIDRETH1,4
+40%,BMI,BMXBMI,6
+40%,BUN,BUN,1
+40%,Systolic BP (Sistolik),BPXSY1,5
+40%,Diastolic BP (Diastolik),BPXDI1,9
+40%,HbA1c,LBXGH,3
+40%,Total Cholesterol,LBXTC,7
+40%,HDL Cholesterol,HDL,8

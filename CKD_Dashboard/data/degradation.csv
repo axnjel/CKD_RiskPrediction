@@ -1,0 +1,81 @@
+Model,Missing_Rate,Missing_Pct,Mechanism,Strategy,N_Train,ACCURACY,F1,AUC,Delta_ACCURACY,Delta_F1,Delta_AUC
+Logistic Regression,0.1,10%,MCAR,imputation,3700,0.8607,0.8602,0.9467,-0.0043,-0.0034,-0.0004
+Random Forest,0.1,10%,MCAR,imputation,3700,0.8596,0.8608,0.9424,-0.0022,-0.0001,0.0005
+XGBoost,0.1,10%,MCAR,imputation,3700,0.8629,0.8633,0.9443,-0.0043,-0.004,0.0001
+FT-Transformer,0.1,10%,MCAR,imputation,3700,0.7622,0.7827,0.8361,-0.0024,0.0038,-0.0036
+Logistic Regression,0.1,10%,MCAR,listwise,1376,0.8629,0.8621,0.9451,-0.0022,-0.0016,-0.0019
+Random Forest,0.1,10%,MCAR,listwise,1376,0.8585,0.859,0.9362,-0.0032,-0.0019,-0.0057
+XGBoost,0.1,10%,MCAR,listwise,1376,0.8618,0.8606,0.9388,-0.0054,-0.0067,-0.0054
+FT-Transformer,0.1,10%,MCAR,listwise,1376,0.7754,0.7832,0.8368,0.0108,0.0043,-0.0029
+Logistic Regression,0.2,20%,MCAR,imputation,3700,0.8618,0.8615,0.9461,-0.0032,-0.0022,-0.001
+Random Forest,0.2,20%,MCAR,imputation,3700,0.8564,0.8559,0.9408,-0.0054,-0.005,-0.0011
+XGBoost,0.2,20%,MCAR,imputation,3700,0.8661,0.8672,0.945,-0.0011,-0.0001,0.0007
+FT-Transformer,0.2,20%,MCAR,imputation,3700,0.7446,0.7646,0.8155,-0.02,-0.0143,-0.0242
+Logistic Regression,0.2,20%,MCAR,listwise,542,0.8575,0.8575,0.9434,-0.0076,-0.0062,-0.0037
+Random Forest,0.2,20%,MCAR,listwise,542,0.8585,0.859,0.9351,-0.0032,-0.0019,-0.0068
+XGBoost,0.2,20%,MCAR,listwise,542,0.838,0.837,0.9337,-0.0292,-0.0304,-0.0106
+FT-Transformer,0.2,20%,MCAR,listwise,542,0.7064,0.7288,0.7618,-0.0582,-0.0501,-0.0779
+Logistic Regression,0.3,30%,MCAR,imputation,3700,0.8585,0.8581,0.9454,-0.0065,-0.0056,-0.0017
+Random Forest,0.3,30%,MCAR,imputation,3700,0.8575,0.8587,0.9384,-0.0043,-0.0022,-0.0035
+XGBoost,0.3,30%,MCAR,imputation,3700,0.8629,0.8633,0.9426,-0.0043,-0.004,-0.0017
+FT-Transformer,0.3,30%,MCAR,imputation,3700,0.7419,0.7604,0.8133,-0.0227,-0.0186,-0.0264
+Logistic Regression,0.3,30%,MCAR,listwise,179,0.8521,0.8486,0.9397,-0.013,-0.0151,-0.0074
+Random Forest,0.3,30%,MCAR,listwise,179,0.838,0.8299,0.9271,-0.0238,-0.0309,-0.0148
+XGBoost,0.3,30%,MCAR,listwise,179,0.8369,0.8328,0.9264,-0.0302,-0.0345,-0.0179
+FT-Transformer,0.3,30%,MCAR,listwise,179,0.7432,0.7532,0.8106,-0.0213,-0.0257,-0.0291
+Logistic Regression,0.4,40%,MCAR,imputation,3700,0.8585,0.8593,0.945,-0.0065,-0.0044,-0.0021
+Random Forest,0.4,40%,MCAR,imputation,3700,0.8639,0.8665,0.9368,0.0022,0.0057,-0.0051
+XGBoost,0.4,40%,MCAR,imputation,3700,0.8618,0.8641,0.9377,-0.0054,-0.0032,-0.0066
+FT-Transformer,0.4,40%,MCAR,imputation,3700,0.7284,0.7503,0.7915,-0.0362,-0.0286,-0.0482
+Logistic Regression,0.4,40%,MCAR,listwise,54,0.8013,0.8119,0.8903,-0.0637,-0.0518,-0.0568
+Random Forest,0.4,40%,MCAR,listwise,54,0.8272,0.8333,0.9111,-0.0346,-0.0275,-0.0309
+XGBoost,0.4,40%,MCAR,listwise,54,0.8045,0.8101,0.8835,-0.0626,-0.0572,-0.0608
+FT-Transformer,0.4,40%,MCAR,listwise,54,0.723,0.7574,0.7903,-0.0416,-0.0215,-0.0494
+Logistic Regression,0.1,10%,MAR,imputation,3700,0.8629,0.8627,0.9474,-0.0022,-0.001,0.0003
+Random Forest,0.1,10%,MAR,imputation,3700,0.8618,0.8627,0.9413,0.0,0.0018,-0.0006
+XGBoost,0.1,10%,MAR,imputation,3700,0.865,0.8657,0.9438,-0.0022,-0.0016,-0.0004
+FT-Transformer,0.1,10%,MAR,imputation,3700,0.7743,0.7899,0.8358,0.0097,0.011,-0.0039
+Logistic Regression,0.1,10%,MAR,listwise,1643,0.8607,0.8568,0.9448,-0.0043,-0.0069,-0.0022
+Random Forest,0.1,10%,MAR,listwise,1643,0.8542,0.8505,0.9395,-0.0076,-0.0104,-0.0024
+XGBoost,0.1,10%,MAR,listwise,1643,0.8596,0.8568,0.9444,-0.0076,-0.0105,0.0001
+FT-Transformer,0.1,10%,MAR,listwise,1643,0.7538,0.64,0.8144,-0.0108,-0.1389,-0.0253
+Logistic Regression,0.2,20%,MAR,imputation,3700,0.8629,0.8639,0.9471,-0.0022,0.0002,0.0
+Random Forest,0.2,20%,MAR,imputation,3700,0.8618,0.8618,0.9403,0.0,0.0009,-0.0016
+XGBoost,0.2,20%,MAR,imputation,3700,0.8661,0.8658,0.9426,-0.0011,-0.0015,-0.0016
+FT-Transformer,0.2,20%,MAR,imputation,3700,0.7743,0.791,0.8286,0.0097,0.0121,-0.0111
+Logistic Regression,0.2,20%,MAR,listwise,955,0.8564,0.8534,0.9447,-0.0086,-0.0103,-0.0023
+Random Forest,0.2,20%,MAR,listwise,955,0.8499,0.8426,0.9326,-0.0119,-0.0183,-0.0093
+XGBoost,0.2,20%,MAR,listwise,955,0.8488,0.8444,0.9363,-0.0184,-0.0229,-0.008
+FT-Transformer,0.2,20%,MAR,listwise,955,0.8168,0.5679,0.854,0.0522,-0.211,0.0143
+Logistic Regression,0.3,30%,MAR,imputation,3700,0.8618,0.8638,0.9474,-0.0032,0.0001,0.0004
+Random Forest,0.3,30%,MAR,imputation,3700,0.8672,0.867,0.9413,0.0054,0.0062,-0.0007
+XGBoost,0.3,30%,MAR,imputation,3700,0.8704,0.8712,0.9454,0.0032,0.0039,0.0011
+FT-Transformer,0.3,30%,MAR,imputation,3700,0.7676,0.7817,0.831,0.003,0.0028,-0.0087
+Logistic Regression,0.3,30%,MAR,listwise,593,0.8575,0.8613,0.9458,-0.0076,-0.0023,-0.0013
+Random Forest,0.3,30%,MAR,listwise,593,0.851,0.855,0.9296,-0.0108,-0.0058,-0.0124
+XGBoost,0.3,30%,MAR,listwise,593,0.8521,0.858,0.9357,-0.0151,-0.0093,-0.0086
+FT-Transformer,0.3,30%,MAR,listwise,593,0.8319,0.5238,0.8328,0.0674,-0.2551,-0.0069
+Logistic Regression,0.4,40%,MAR,imputation,3700,0.865,0.8674,0.9472,0.0,0.0038,0.0001
+Random Forest,0.4,40%,MAR,imputation,3700,0.8585,0.8568,0.9388,-0.0032,-0.004,-0.0031
+XGBoost,0.4,40%,MAR,imputation,3700,0.8672,0.867,0.9443,0.0,-0.0003,0.0001
+FT-Transformer,0.4,40%,MAR,imputation,3700,0.8054,0.8186,0.8483,0.0408,0.0397,0.0086
+Logistic Regression,0.4,40%,MAR,listwise,318,0.8369,0.829,0.9314,-0.0281,-0.0347,-0.0157
+Random Forest,0.4,40%,MAR,listwise,318,0.8153,0.7976,0.9183,-0.0464,-0.0632,-0.0237
+XGBoost,0.4,40%,MAR,listwise,318,0.8078,0.7871,0.9117,-0.0594,-0.0802,-0.0325
+FT-Transformer,0.4,40%,MAR,listwise,318,0.8027,0.8166,0.8558,0.0381,0.0377,0.0161
+Logistic Regression,0.0,0%,MCAR,imputation,3700,0.865,0.8637,0.9471,0.0,0.0,0.0
+Logistic Regression,0.0,0%,MCAR,listwise,3700,0.865,0.8637,0.9471,0.0,0.0,0.0
+Logistic Regression,0.0,0%,MAR,imputation,3700,0.865,0.8637,0.9471,0.0,0.0,0.0
+Logistic Regression,0.0,0%,MAR,listwise,3700,0.865,0.8637,0.9471,0.0,0.0,0.0
+Random Forest,0.0,0%,MCAR,imputation,3700,0.8618,0.8609,0.9419,0.0,0.0,0.0
+Random Forest,0.0,0%,MCAR,listwise,3700,0.8618,0.8609,0.9419,0.0,0.0,0.0
+Random Forest,0.0,0%,MAR,imputation,3700,0.8618,0.8609,0.9419,0.0,0.0,0.0
+Random Forest,0.0,0%,MAR,listwise,3700,0.8618,0.8609,0.9419,0.0,0.0,0.0
+XGBoost,0.0,0%,MCAR,imputation,3700,0.8672,0.8673,0.9443,0.0,0.0,0.0
+XGBoost,0.0,0%,MCAR,listwise,3700,0.8672,0.8673,0.9443,0.0,0.0,0.0
+XGBoost,0.0,0%,MAR,imputation,3700,0.8672,0.8673,0.9443,0.0,0.0,0.0
+XGBoost,0.0,0%,MAR,listwise,3700,0.8672,0.8673,0.9443,0.0,0.0,0.0
+FT-Transformer,0.0,0%,MCAR,imputation,3700,0.7646,0.7789,0.8397,0.0,0.0,0.0
+FT-Transformer,0.0,0%,MCAR,listwise,3700,0.7646,0.7789,0.8397,0.0,0.0,0.0
+FT-Transformer,0.0,0%,MAR,imputation,3700,0.7646,0.7789,0.8397,0.0,0.0,0.0
+FT-Transformer,0.0,0%,MAR,listwise,3700,0.7646,0.7789,0.8397,0.0,0.0,0.0

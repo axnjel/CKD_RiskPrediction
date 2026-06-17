@@ -1,0 +1,70 @@
+{
+  "FEATURES": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "RIDRETH1",
+    "BMXBMI",
+    "BUN",
+    "BPXSY1",
+    "BPXDI1",
+    "LBXGH",
+    "LBXTC",
+    "HDL"
+  ],
+  "NUMERICAL_FEATURES": [
+    "RIDAGEYR",
+    "BMXBMI",
+    "BUN",
+    "BPXSY1",
+    "BPXDI1",
+    "LBXGH",
+    "LBXTC",
+    "HDL"
+  ],
+  "CATEGORICAL_FEATURES": [
+    "RIAGENDR",
+    "RIDRETH1"
+  ],
+  "impute_stats": {
+    "RIDAGEYR": {
+      "strategy": "median",
+      "value": 63.0
+    },
+    "BMXBMI": {
+      "strategy": "median",
+      "value": 28.2
+    },
+    "BUN": {
+      "strategy": "median",
+      "value": 16.0
+    },
+    "BPXSY1": {
+      "strategy": "median",
+      "value": 124.0
+    },
+    "BPXDI1": {
+      "strategy": "median",
+      "value": 68.0
+    },
+    "LBXGH": {
+      "strategy": "median",
+      "value": 5.7
+    },
+    "LBXTC": {
+      "strategy": "median",
+      "value": 180.0
+    },
+    "HDL": {
+      "strategy": "median",
+      "value": 50.0
+    },
+    "RIAGENDR": {
+      "strategy": "mode",
+      "value": 2.0
+    },
+    "RIDRETH1": {
+      "strategy": "mode",
+      "value": 3.0
+    }
+  }
+}
